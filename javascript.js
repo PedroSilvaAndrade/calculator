@@ -59,7 +59,7 @@ botaoEqual.addEventListener("click", () => {
 })
 
 
-const botao1 = document.getElementById("1")
+const buttonOne = document.getElementById("1")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 1;
@@ -68,7 +68,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao2 = document.getElementById("2")
+const buttonTwo = document.getElementById("2")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 2;
@@ -77,7 +77,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao3 = document.getElementById("3")
+const buttonThree = document.getElementById("3")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 3;
@@ -86,7 +86,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao4 = document.getElementById("4")
+const buttonFour = document.getElementById("4")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 4;
@@ -95,7 +95,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao5 = document.getElementById("5")
+const buttonFive = document.getElementById("5")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 5;
@@ -104,7 +104,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao6 = document.getElementById("6")
+const buttonSix = document.getElementById("6")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 6;
@@ -113,7 +113,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao7 = document.getElementById("7")
+const buttonSeven = document.getElementById("7")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 7;
@@ -122,7 +122,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao8 = document.getElementById("8")
+const buttonEigth = document.getElementById("8")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 8;
@@ -131,7 +131,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao9 = document.getElementById("9")
+const buttonNine = document.getElementById("9")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 9;
@@ -140,7 +140,7 @@ botao1.addEventListener("click", () => {
     }
 })
 
-const botao0 = document.getElementById("0")
+const buttonZero = document.getElementById("0")
 botao1.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 0;
@@ -149,6 +149,4 @@ botao1.addEventListener("click", () => {
     }
 })
 
-
-
-
+const buttonContent = document.getElementsByClassName("content")
