@@ -1,5 +1,9 @@
+body {
+    background-color: #121212;
+}
+
 .calculator {
-    background-color: black;
+    background-color: #121212;
     position: fixed;
     top: 50%;
     left: 50%;
@@ -7,7 +11,8 @@
 
     width: 30%;       
     height: 80%;  
-    border: 1px solid black;
+    border: 1px solid white;
+    border-radius: 10px;
 }
 
 .screen {
@@ -24,7 +29,34 @@
     height: 60%;
     margin-left: 10%;
     margin-top: 10%;
+    background-color: #303134;
 
     display: grid;
     grid-template-columns: repeat(4, 1fr);
+}
+
+.content {
+    background-color: #303134;
+    width: 100%;
+    height: 100%;   
+    color: white;
+    margin: 0;
+}
+
+.contentTxt {
+    color: white;
+}
+
+#one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
+    background-color: #303134;
+    color: white;
+    border-radius: 10px;
+    border-width: 0px;
+}
+
+#add, #equal, #div, #mul, #sub {
+    background-color: #8AB4F8;
+    color: white;
+    border-radius: 10px;
+    border-width: 0px;
 }
