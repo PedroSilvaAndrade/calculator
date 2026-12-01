@@ -11,16 +11,18 @@ body {
 
     width: 30%;       
     height: 80%;  
-    border: 1px solid white;
+    border: 1px solid #303134;
     border-radius: 10px;
 }
 
-.screen {
+#screen {
     background-color: white;
     width: 80%;
     height: 15%;
     margin-left: 10%;
     margin-top: 10%;
+    border: 1px solid #303134;
+    border-radius: 10px;
 }
 
 .buttons {
@@ -30,31 +32,21 @@ body {
     margin-left: 10%;
     margin-top: 10%;
     background-color: #303134;
+    border-radius: 10px;
 
     display: grid;
     grid-template-columns: repeat(4, 1fr);
 }
 
-.content {
-    background-color: #303134;
-    width: 100%;
-    height: 100%;   
-    color: white;
-    margin: 0;
-}
 
-.contentTxt {
-    color: white;
-}
-
-#one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
+#zero, #one, #two, #three, #four, #five, #six, #seven, #eight, #nine {
     background-color: #303134;
     color: white;
     border-radius: 10px;
     border-width: 0px;
 }
 
-#add, #equal, #div, #mul, #sub {
+#add, #equal, #div, #mul, #sub, #clear {
     background-color: #8AB4F8;
     color: white;
     border-radius: 10px;

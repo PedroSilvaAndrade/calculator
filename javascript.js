@@ -1,6 +1,9 @@
+let expression = []
 let num1 = null;
 let num2 = null;
 let operation = null;
+
+
 
 function add (num1, num2) {
     return num1 + num2;
@@ -39,115 +42,134 @@ botaoEqual.addEventListener("click", () => {
 })
 
 const botaoAdd = document.getElementById("add")
-botaoEqual.addEventListener("click", () => {
+botaoAdd.addEventListener("click", () => {
     operation = "+";
 })
 
 const botaoSub = document.getElementById("sub")
-botaoEqual.addEventListener("click", () => {
+botaoSub.addEventListener("click", () => {
     operation = "-";
 })
 
 const botaoMult = document.getElementById("mul")
-botaoEqual.addEventListener("click", () => {
+botaoMult.addEventListener("click", () => {
     operation = "*";
 })
 
 const botaoDivide = document.getElementById("div")
-botaoEqual.addEventListener("click", () => {
+botaoDivide.addEventListener("click", () => {
     operation = "/";
 })
 
 
 const buttonOne = document.getElementById("one")
-botao1.addEventListener("click", () => {
+buttonOne.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 1;
     } else if (num2 === null) {
         num2 = 1;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonTwo = document.getElementById("two")
-botao1.addEventListener("click", () => {
+buttonTwo.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 2;
     } else if (num2 === null) {
         num2 = 2;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonThree = document.getElementById("three")
-botao1.addEventListener("click", () => {
+buttonThree.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 3;
     } else if (num2 === null) {
         num2 = 3;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonFour = document.getElementById("four")
-botao1.addEventListener("click", () => {
+buttonFour.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 4;
     } else if (num2 === null) {
         num2 = 4;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonFive = document.getElementById("five")
-botao1.addEventListener("click", () => {
+buttonFive.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 5;
     } else if (num2 === null) {
         num2 = 5;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonSix = document.getElementById("six")
-botao1.addEventListener("click", () => {
+buttonSix.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 6;
     } else if (num2 === null) {
         num2 = 6;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonSeven = document.getElementById("seven")
-botao1.addEventListener("click", () => {
+buttonSeven.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 7;
     } else if (num2 === null) {
         num2 = 7;
     }
+    expression.push(num1 || num2)
 })
 
-const buttonEigth = document.getElementById("eight")
-botao1.addEventListener("click", () => {
+const buttonEight = document.getElementById("eight")
+buttonEight.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 8;
     } else if (num2 === null) {
         num2 = 8;
     }
+    expression.push(num1 || num2)
 })
 
 const buttonNine = document.getElementById("nine")
-botao1.addEventListener("click", () => {
+buttonNine.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 9;
     } else if (num2 === null) {
         num2 = 9;
     }
+    expression.push(num1 || num2)
 })
 
-const buttonZero = document.getElementById("0")
-botao1.addEventListener("click", () => {
+const buttonZero = document.getElementById("zero")
+buttonZero.addEventListener("click", () => {
     if (num1 === null) {
         num1 = 0;
     } else if (num2 === null) {
         num2 = 0;
     }
+    expression.push(num1 || num2)
 })
 
-const content = document.getElementById("contentTxt")
-content.textContent = "Aaaaaaaaaaaaaaa";
+const content = document.getElementById("screenContent")
+document.querySelector(".buttons").addEventListener("click", () => {
+    for(const item of expression) {
+        
+    }
+    content.textContent = `${num1 ?? ""} ${operation ?? ""} ${num2 ?? ""}`;
+});
+
+
+console.log(expression)
+
