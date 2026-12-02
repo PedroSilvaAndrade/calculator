@@ -162,13 +162,20 @@ buttonZero.addEventListener("click", () => {
     expression.push(num1 || num2)
 })
 
+
 const content = document.getElementById("screenContent")
 document.querySelector(".buttons").addEventListener("click", () => {
-    for(const item of expression) {
-        
+    for (const items of expression) {
+         content.textContent = expression.join(" ");
     }
-    content.textContent = `${num1 ?? ""} ${operation ?? ""} ${num2 ?? ""}`;
 });
+
+
+const buttonClear = document.getElementById("clear")
+buttonClear.addEventListener("click", () => {
+    content.textContent = "";
+    expression = [];
+})
 
 
 console.log(expression)
